@@ -10,7 +10,7 @@
     { "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80", "cat": "nature", "label": "Sunset Ridge" },
     { "src": "https://images.unsplash.com/photo-1559025346-3cbdaf2b9168?w=700&q=80", "cat": "beach", "label": "Hidden Cove" },
     { "src": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=700&q=80", "cat": "people", "label": "Festival Night" },
-    { "src": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?w=700&q=80", "cat": "culture", "label": "Tenun Ikat" },
+    { "src": "public/images/tenun lontar.jpg", "cat": "culture", "label": "Tenun Ikat" },
     { "src": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=700&q=80", "cat": "culture", "label": "Craft Market" },
     { "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80", "cat": "food", "label": "Local Flavours" }
   ]

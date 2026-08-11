@@ -24,11 +24,11 @@ export function ArticlePage() {
     };
   }, []);
 
-  const article = content.articles.cards.find(a => a.id === id);
+  const article = content.articles.cards.find((a: { id: string }) => a.id === id);
 
   return (
     <>
-      <SiteHeader navItems={content.nav.map(nav => ({...nav, href: `/#${nav.href.split('#')[1]}`}))} scrolled={scrolled} brand={<>{content.footer.brand.split(' ')[0]} <span>{content.footer.brand.split(' ')[1]}</span></>} />
+      <SiteHeader navItems={content.nav.map((nav: { href: string; label: string }) => ({ ...nav, href: `/#${nav.href.split('#')[1]}` }))} scrolled={scrolled} brand={<>{content.footer.brand.split(' ')[0]} <span>{content.footer.brand.split(' ')[1]}</span></>} />
       
       <main className="content-section content-section--light" style={{ minHeight: '100vh', paddingTop: '160px' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
@@ -65,7 +65,7 @@ export function ArticlePage() {
               
               <img src={article.image} alt={article.title} style={{ width: '100%', height: '500px', objectFit: 'cover', borderRadius: '24px', marginBottom: '60px', boxShadow: 'var(--shadow)' }} />
               
-              <div style={{ fontSize: '1.15rem', lineHeight: 1.8, color: 'rgba(13, 27, 40, 0.85)' }}>
+              <div style={{ fontSize: '1.15rem', lineHeight: 1.8, color: 'rgba(13, 27, 40, 0.85)', whiteSpace: 'pre-wrap' }}>
                 {((lang === 'id' && article.content_id ? article.content_id : article.content) || '').length > 0 && (
                   <>
                     <span style={{ float: 'left', fontSize: '4.5rem', lineHeight: 0.8, paddingTop: '8px', paddingRight: '16px', fontFamily: "'Cormorant Garamond', serif", color: 'var(--teal)' }}>

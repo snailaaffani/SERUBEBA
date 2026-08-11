@@ -9,20 +9,20 @@ type SiteContent = typeof siteContent;
 type IconName = Parameters<typeof Icon>[0]['name'];
 
 export function DestinationsSection({ destinations }: Pick<SiteContent, 'destinations'>) {
+  const featuredCard = destinations.featuredCard ?? destinations.cards[0];
+
   return (
     <section id="destinations" className="content-section content-section--dark">
       <SectionHeading eyebrow={destinations.eyebrow} title={destinations.title} accent="Rote" />
-      <div className="dest-grid">
-        {destinations.cards.map((card, index) => (
-          <article key={card.title} className={`dest-card reveal reveal-delay-${Math.min(index, 3)}`}>
-            <img src={card.image} alt={card.title} />
-            <div className="dest-card-overlay">
-              <span className="dest-card-tag">{card.tag}</span>
-              <h3 className="dest-card-title">{card.title}</h3>
-              <p className="dest-card-sub">{card.sub}</p>
-            </div>
-          </article>
-        ))}
+      <div className="dest-showcase reveal">
+        <div className="dest-showcase-media">
+          <img src={featuredCard?.image ?? '/images/peta.jpg'} alt={featuredCard?.title ?? 'Desa Serubeba'} />
+        </div>
+
+        <div className="dest-showcase-copy">
+          <h3 className="dest-showcase-title">{featuredCard?.title ?? 'Eksplorasi'}</h3>
+          <p className="dest-showcase-text" dangerouslySetInnerHTML={{ __html: destinations.description ?? 'Peta administratif ini menyajikan gambaran lengkap mengenai kondisi geografis dan pembagian wilayah Desa Serubeba.' }} />
+        </div>
       </div>
     </section>
   );
@@ -71,7 +71,7 @@ export function TourismSection({ tourism }: Pick<SiteContent, 'tourism'>) {
         });
 
   return (
-    <section id="tourism" className="content-section content-section--dark tourism-section">
+    <section id="tourism" className="content-section content-section--light tourism-section">
       <div className="tourism-intro">
         <SectionHeading eyebrow={tourism.eyebrow} title={tourism.title} accent="Every Corner" />
         <div className="filter-pills">
@@ -105,7 +105,7 @@ export function TourismSection({ tourism }: Pick<SiteContent, 'tourism'>) {
 export function CultureSection({ culture }: Pick<SiteContent, 'culture'>) {
   return (
     <section id="culture" className="content-section content-section--forest culture-section">
-      <SectionHeading eyebrow={culture.eyebrow} title={culture.title} accent="Traditions" />
+      <SectionHeading eyebrow={culture.eyebrow} title={culture.title} accent={culture.accent} />
 
       <div className="culture-grid">
         <div className="culture-items">
@@ -123,10 +123,10 @@ export function CultureSection({ culture }: Pick<SiteContent, 'culture'>) {
         </div>
 
         <div className="culture-image reveal">
-          <img src={culture.image} alt="Sasando traditional music" />
+          <img src={culture.image} alt={culture.imageAlt ?? culture.imageLabel?.title ?? 'Sasando traditional music'} />
           <div className="culture-image-label">
-            <p>Traditional Heritage</p>
-            <strong>Sasando — Spirit of Rote</strong>
+            <p>{culture.imageLabel?.eyebrow ?? 'Traditional Heritage'}</p>
+            <strong>{culture.imageLabel?.title ?? 'Sasando — Spirit of Rote'}</strong>
           </div>
         </div>
       </div>
@@ -137,7 +137,7 @@ export function CultureSection({ culture }: Pick<SiteContent, 'culture'>) {
 export function UmkmSection({ umkm }: Pick<SiteContent, 'umkm'>) {
   return (
     <section id="umkm" className="content-section content-section--light umkm-section">
-      <SectionHeading eyebrow={umkm.eyebrow} title={umkm.title} accent="Local Products" />
+      <SectionHeading eyebrow={umkm.eyebrow} title={umkm.title} accent={umkm.accent} />
 
       <div className="umkm-grid">
         {umkm.cards.map((card, index) => (

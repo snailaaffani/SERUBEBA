@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 
 import siteContent from '../data/site-content.json';
 import { SiteFooter } from '../components/layout/SiteFooter';
@@ -24,6 +25,7 @@ import { WeatherSection } from '../components/sections/WeatherSection';
 type SiteContent = typeof siteContent;
 
 export function HomePage() {
+  const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -51,15 +53,33 @@ export function HomePage() {
     };
   }, []);
 
-  const content = siteContent as SiteContent;
+  useEffect(() => {
+    if (!location.hash) return;
+    const element = document.querySelector(location.hash);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  }, [location.hash]);
+
+  const [content, setContent] = useState<SiteContent>(siteContent as SiteContent);
+
+  // Enable HMR for site content JSON so edits reflect immediately in preview
+  useEffect(() => {
+    const hot = (import.meta as any).hot;
+    if (!hot) return;
+
+    hot.accept('../data/site-content.json', (newModule: any) => {
+      if (newModule && newModule.default) setContent(newModule.default as SiteContent);
+    });
+  }, []);
 
   return (
     <>
       <SiteHeader navItems={content.nav} scrolled={scrolled} brand={<>{content.footer.brand.split(' ')[0]} <span>{content.footer.brand.split(' ')[1]}</span></>} />
       <main>
         <HeroSection hero={content.hero} />
-        <DestinationsSection destinations={content.destinations} />
         <AboutSection about={content.about} />
+        <DestinationsSection destinations={content.destinations} />
         <TourismSection tourism={content.tourism} />
         <CultureSection culture={content.culture} />
         <UmkmSection umkm={content.umkm} />

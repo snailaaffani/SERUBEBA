@@ -31,7 +31,7 @@ export function WeatherSection({ weather }: Pick<SiteContent, 'weather'>) {
   return (
     <section id="weather-section" className="content-section content-section--dark weather-section">
       <div className="wx-wrapper">
-        <SectionHeading eyebrow={weather.eyebrow} title={weather.title} accent="Visit Rote" description={weather.subtitle} />
+        <SectionHeading eyebrow={weather.eyebrow} title={weather.title} accent="Visit Desa Serubeba" description={weather.subtitle} />
 
         <div className="wx-live-bar reveal">
           <div className="wx-live-item">

@@ -28,7 +28,7 @@ export function ItinerarySection() {
     <section id="itinerary" className="content-section content-section--dark itinerary-section">
       <div className="iti-wrapper">
         <div className="iti-header reveal">
-          <SectionHeading eyebrow="Plan Your Visit" title="Build Your Rote Journey" accent="Rote Journey" />
+          <SectionHeading eyebrow="Plan Your Visit" title="Build Your Desa Serubeba Journey" accent="Desa Serubeba Journey" />
           <p className="iti-subtitle">Choose your travel style. We craft the perfect island itinerary — every detail considered.</p>
         </div>
 
@@ -116,7 +116,7 @@ export function ItinerarySection() {
 
         <div className="itin-cta-bar reveal">
           <div className="itin-cta-text">
-            <strong>Ready to explore Rote?</strong>
+            <strong>Ready to explore Desa Serubeba?</strong>
             <span>Download this itinerary as PDF or share with your travel group.</span>
           </div>
           <div className="itin-cta-actions">

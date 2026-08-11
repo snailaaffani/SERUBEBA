@@ -1,11 +1,11 @@
 {
   "nav": [
     {
-      "label": "About",
-      "href": "#about"
+      "label": "Tentang",
+      "href": "#destinations"
     },
     {
-      "label": "Tourism",
+      "label": "Pariwisata",
       "href": "#tourism"
     },
     {
@@ -13,34 +13,34 @@
       "href": "#umkm"
     },
     {
-      "label": "Events",
+      "label": "Agenda",
       "href": "#events"
     },
     {
-      "label": "Gallery",
+      "label": "Galeri",
       "href": "#gallery"
     },
     {
-      "label": "Articles",
+      "label": "Artikel",
       "href": "#articles"
     },
     {
-      "label": "Contact",
+      "label": "Kontak",
       "href": "#contact"
     }
   ],
   "hero": {
     "eyebrow": "Nusa Tenggara Timur, Indonesia",
-    "title": "ROTE",
+    "title": "DESA SERUBEBA",
     "subtitle": "The Hidden Paradise of Eastern Indonesia",
     "buttons": [
       {
-        "label": "Explore Rote",
+        "label": "Jelajahi Desa Serubeba",
         "href": "#tourism",
         "variant": "primary"
       },
       {
-        "label": "Watch Story",
+        "label": "Lihat Cerita",
         "href": "#gallery",
         "variant": "ghost"
       }
@@ -67,14 +67,18 @@
     ]
   },
   "destinations": {
-    "eyebrow": "Explore",
-    "title": "Top Destinations in Rote",
+    "eyebrow": "Peta Administratif Desa",
+    "title": "Tentang Desa Serubeba",
+    "description": "Peta administratif ini menyajikan gambaran lengkap mengenai kondisi geografis dan pembagian wilayah Desa Serubeba, Kecamatan Rote Timur, Kabupaten Rote Ndao. Desa Serubeba dibagi menjadi empat dusun, yaitu <em>Dusun Lookoen</em>, <em>Dusun Noli</em>, <em>Dusun Oepua</em>, dan <em>Dusun Rarano</em>, serta jaringan jalan, sungai, dan jembatan yang menghubungkan berbagai wilayah di desa. Selain itu, Desa Serubeba juga berbatasan dengan beberapa desa seperti Daiama, Papela, Londalusi, Lakamola, Matasio, dan Batefalu, serta berbatasan langsung dengan Laut Timor di bagian utara.",
+    "featuredCard": {
+      "tag": "Eksplorasi",
+      "title": "Desa Serubeba",
+      "image": "/images/peta.jpg"
+    },
     "cards": [
       {
-        "tag": "Beach",
-        "title": "Pantai Bo'a",
-        "sub": "World-class left-hand surf break",
-        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80"
+        "title": "Desa Serubeba",
+        "image": "/images/peta.jpg"
       },
       {
         "tag": "Viewpoint",
@@ -103,22 +107,22 @@
     ]
   },
   "about": {
-    "eyebrow": "Our Island",
-    "title": "Rote — Indonesia's Southernmost Gem",
-    "text": "Rote Island sits at the southern tip of Indonesia, closer to Australia than to Java. Home to the Sasando harp, vast lontar palm groves, and some of the world's finest left-hand surf breaks, Rote is an island where authentic culture meets natural beauty.",
-    "button": "Discover More",
+    "eyebrow": "Pulau Kami",
+    "title": "Desa Serubeba — Warisan Tradisi di Tanah Rote, Nusa Tenggara Timur",
+    "text": "Desa Serubeba adalah destinasi yang memadukan budaya desa yang autentik, pemandangan laut, dan tradisi yang tetap hidup dalam satu bentang alam yang tak terlupakan. Terletak di ujung timur Rote, desa ini dikenal dengan alat musik Sasando, warisan lontar, dan semangat komunitas yang hangat.",
+    "button": "Temukan Lebih Banyak",
     "badge": {
-      "value": "500+",
+      "value": "100+",
       "label": "Years of Tradition"
     },
     "images": [
-      "https://images.unsplash.com/photo-1573790387438-4da905039392?w=700&q=80",
-      "https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?w=500&q=80"
+      "/images/tenun-lontar.jpg",
+      "/images/sasando.jpg"
     ]
   },
   "tourism": {
-    "eyebrow": "Destinations",
-    "title": "Explore Every Corner",
+    "eyebrow": "Eksplorasi",
+    "title": "Jelajahi Setiap Sudut",
     "filters": [
       "All",
       "Beaches",
@@ -130,114 +134,140 @@
     "cards": [
       {
         "tag": "Surfing",
-        "title": "Pantai Bo'a",
-        "sub": "Ba'a, Rote",
-        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=700&q=80"
+        "title": "Bukit Cinta",
+        "sub": "Bukit Cinta",
+        "image": "/images/bukit-cinta.jpg"
       },
       {
         "tag": "Beach Village",
-        "title": "Nembrala Beach",
-        "sub": "West Rote",
-        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80"
+        "title": "SD N Hailean",
+        "sub": "SD N Hailean",
+        "image": "/images/hailean.jpg"
       },
       {
         "tag": "Nature",
-        "title": "Lontar Palm Forest",
-        "sub": "Central Rote",
-        "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=700&q=80"
+        "title": "SMA N 1 Rote Timur",
+        "sub": "SMA N 1 Rote Timur",
+        "image": "/images/sma.jpg"
       },
       {
         "tag": "Hidden Gem",
-        "title": "Pantai Mulut Seribu",
-        "sub": "South Coast",
-        "image": "https://images.unsplash.com/photo-1559025346-3cbdaf2b9168?w=700&q=80"
+        "title": "Tenun Ikat",
+        "sub": "Tenun Ikat",
+        "image": "/images/alat-tenun.jpg"
       },
       {
         "tag": "Marine Life",
-        "title": "Batu Termanu",
-        "sub": "East Rote",
-        "image": "https://images.unsplash.com/photo-1518155317743-a8ff43ea6a5f?w=700&q=80"
+        "title": "Perkebunan",
+        "sub": "Perkebunan",
+        "image": "/images/kebun2.jpg"
       }
     ]
   },
   "culture": {
-    "eyebrow": "Heritage",
-    "title": "Culture & Traditions",
+    "eyebrow": "Warisan",
+    "title": "Budaya & Tradisi",
+    "accent": "Tradisi",
+    "imageAlt": "Sasando traditional music",
     "items": [
       {
         "icon": "music",
         "title": "Sasando",
-        "desc": "The iconic palm-leaf harp of Rote and a symbol of the island's identity."
+        "desc": "Alat musik petik tradisional Rote dengan suara khas dan peran penting dalam upacara lokal."
       },
       {
         "icon": "weave",
         "title": "Tenun Ikat Rote",
-        "desc": "Hand-woven textiles with intricate geometric patterns and natural dyes."
+        "desc": "Kain tenun tangan bermotif khas Rote, dibuat dengan teknik ikat dan pewarna alami."
       },
       {
         "icon": "mask",
-        "title": "Ti'i Langga Dance",
-        "desc": "Ceremonial dances performed during harvest festivals and island celebrations."
+        "title": "Tarian Foti",
+        "desc": "Tarian tradisional Rote yang memadukan gerakan energik dan musik alsintan, sering ditampilkan pada perayaan panen dan pesta desa."
       },
       {
         "icon": "palm",
-        "title": "Lontar Palm Culture",
-        "desc": "Every part of the palm is used — sap, leaves, fibres, and wood."
+        "title": "Budaya Lontar",
+        "desc": "Budaya pemanfaatan pohon lontar untuk dibuat gula, anyaman, dan bahan kerajinan sehari-hari."
       }
     ],
-    "image": "https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?w=700&q=80"
+    "image": "/images/masak-gula.jpg",
+    "imageLabel": {
+      "eyebrow": "Warisan Tradisional",
+      "title": "— Pembuatan gula cair dari pohon lontar"
+    }
   },
   "umkm": {
-    "eyebrow": "Local Makers",
-    "title": "UMKM & Local Products",
+    "eyebrow": "Pembuat Lokal",
+    "title": "Produk Lokal & UMKM",
+    "accent": "Produk Lokal",
     "cards": [
       {
-        "category": "Woven Textile",
-        "title": "Tenun Ikat Rote",
-        "desc": "Hand-crafted fabrics using natural dyes and traditional looms.",
-        "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-        "cta": "Connect with Maker"
-      },
-      {
-        "category": "Instruments",
+        "id": "sasando-rote",
         "title": "Sasando Rote",
-        "desc": "Handmade Sasando instruments from decorative pieces to concert-grade harps.",
-        "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80",
-        "cta": "Connect with Maker"
+        "image": "/images/sasando.jpg",
+        "content": "Desa Serubeba menjadi salah satu desa yang terus menjaga kelestarian budaya lokal, salah satunya melalui seni memainkan sasando. Alat musik tradisional khas Pulau Rote ini telah diwariskan secara turun-temurun dan hingga kini masih dimainkan serta diajarkan kepada generasi muda sebagai bagian dari upaya pelestarian budaya.\n\nBagi masyarakat Rote, sasando bukan sekadar alat musik, tetapi juga menjadi simbol identitas budaya yang mampu menyatukan masyarakat tanpa membedakan suku maupun agama. Alunan sasando kerap mengiringi berbagai kegiatan adat, penyambutan tamu, pertunjukan seni, hingga perlombaan budaya. Meski demikian, memainkan sasando bukanlah hal yang mudah. Berbeda dengan alat musik modern yang memiliki notasi, permainan sasando lebih mengandalkan kepekaan rasa, pendengaran, dan pengalaman berlatih secara konsisten.\n\nDalam proses pembuatannya, sasando juga mencerminkan kearifan lokal masyarakat Rote. Resonatornya dibuat dari daun lontar yang menjadi ciri khas utama alat musik ini, sedangkan badan sasando menggunakan bambu dan beberapa bagian lainnya memanfaatkan kayu lokal. Seiring perkembangan zaman, beberapa komponennya telah dimodifikasi menggunakan bahan yang lebih modern, seperti kawat kopling sepeda motor sebagai pengganti senar tradisional. Namun demikian, penggunaan daun lontar tetap dipertahankan karena menjadi elemen penting yang menghasilkan karakter suara khas sasando.\n\nKeterlibatan generasi muda menjadi harapan besar dalam menjaga keberlangsungan alat musik tradisional ini. Berbagai penampilan sasando yang melibatkan anak-anak pada kegiatan budaya menjadi bukti bahwa sasando masih hidup dan terus diwariskan kepada generasi berikutnya. Pelestarian ini diharapkan tidak hanya mempertahankan warisan leluhur, tetapi juga memperkenalkan sasando kepada masyarakat Indonesia hingga mancanegara sebagai identitas budaya yang membanggakan.",
+        "cta": "Cerita selengkapnya"
       },
       {
+        "id": "tenun-ikat-rote",
+        "category": "Instruments",
+        "title": "Tenun Ikat Rote",
+        "image": "/images/tenun.jpeg",
+        "content": [
+        "Tenun ikat Rote merupakan salah satu warisan budaya yang menjadi identitas masyarakat Pulau Rote, termasuk di Desa Serubeba. Kain tenun ini tidak hanya berfungsi sebagai busana adat, tetapi juga memiliki nilai sejarah, filosofi, dan makna budaya yang diwariskan secara turun-temurun. Setiap motif tenun mencerminkan kehidupan masyarakat Rote, mulai dari unsur alam, nilai-nilai kebersamaan, hingga identitas daerah yang menjadikan setiap helai kain memiliki cerita tersendiri.",
+        "\n\nDi Desa Serubeba, keterampilan menenun masih terus diwariskan dari generasi ke generasi sebagai bagian dari upaya melestarikan budaya lokal. Selain digunakan dalam berbagai upacara adat dan acara budaya, kain tenun juga menjadi salah satu produk unggulan masyarakat yang memiliki nilai ekonomi. Hingga saat ini, masih dapat ditemui pelaku usaha tenun ikat di Desa Serubeba yang telah mendistribusikan kainnya hingga ke Pulau Jawa. Melalui pengembangan kerajinan tenun, masyarakat tidak hanya menjaga kelestarian warisan leluhur, tetapi juga membuka peluang peningkatan kesejahteraan melalui sektor ekonomi kreatif."
+        ],  
+        "cta": "Cerita selengkapnya"
+      },
+      {
+        "id": "tarian-foti",
         "category": "Crafts",
-        "title": "Kerajinan Lontar",
-        "desc": "Baskets and mats woven from lontar palm leaves.",
-        "image": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?w=600&q=80",
-        "cta": "Connect with Maker"
+        "title": "Tarian Foti",
+        "image": "/images/fotti.jpg",
+        "content": [
+        "Di Desa Serubeba, Tarian Foti masih menjadi salah satu tarian adat khas Pulau Rote yang hingga kini terus dilestarikan oleh masyarakat. Tarian ini menjadi bagian penting dalam berbagai kegiatan adat, penyambutan tamu, perayaan budaya, maupun acara-acara besar yang melibatkan masyarakat. Dengan gerakan yang sederhana namun penuh makna, Tarian Foti diartikan sebagai bentuk keharmonisan dan semangat kebersamaan.",
+        "\n\nAlunan gong dan alat musik khas Rote lainnya mengiringi setiap gerakan sehingga menciptakan suasana yang hangat dan penuh kekeluargaan. Keindahan Tarian Foti tidak hanya terletak pada gerakannya, tetapi juga pada makna yang terkandung di dalamnya. Setiap irama dan gerak menjadi simbol keharmonisan hubungan antar masyarakat, rasa syukur atas karunia alam, serta kebanggaan terhadap jati diri budaya Rote yang telah diwariskan secara turun-temurun."
+        ],
+        "cta": "Cerita selengkapnya"
       },
       {
+        "id": "gula-lontar",
         "category": "Culinary",
-        "title": "Kuliner Lokal",
-        "desc": "Traditional seafood dishes and lontar sugar specialties.",
-        "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
-        "cta": "Explore Flavors"
+        "title": "Gula Lontar",
+        "image": "/images/gula-lontar.jpg",
+        "content": [
+        "Di Desa Serubeba, terdapat usaha pembuatan gula lontar yang telah dijalankan sejak tahun 1952 dan merupakan warisan turun-temurun dari orang tua. Proses pembuatan gula lontar dimulai dengan mengambil nira dari pohon lontar, kemudian menampungnya di dalam bokor sebelum dimasak di atas tungku. Nira dimasak hingga mendidih terus-menerus sampai mencapai tingkat kematangan yang tepat.", 
+        "\n\nSebelum dimasak, nira terlebih dahulu disaring agar kotoran dari pohon lontar tidak ikut tercampur. Setelah didinginkan, gula kemudian dimasukkan ke dalam jeriken. Dalam satu hari, hasil produksi biasanya hanya mencapai sekitar setengah jeriken sehingga diperlukan dua hari untuk menghasilkan satu jerigen penuh. Proses memasak gula membutuhkan ketelitian yang tinggi karena apabila terlambat mengangkatnya dari tungku, gula akan hangus dan berubah menjadi hitam.", 
+        "\n\nSelama ini pembeli datang langsung ke rumah pembuat untuk membeli gula lontar. Informasi mengenai usaha ini menyebar dari mulut ke mulut. Pembeli kemudian memasarkannya ke Kupang, bahkan ada yang membawa hingga Atambua. Namun, hingga saat ini pemasarannya belum menjangkau luar Provinsi Nusa Tenggara Timur."
+        ],
+        "cta": "Cerita selengkapnya"
       },
       {
+        "id": "kripik-pisang",
         "category": "Accessories",
-        "title": "Ti'i Langga Hat",
-        "desc": "The iconic ceremonial hat of Rote made from lontar palm.",
-        "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80",
-        "cta": "Connect with Maker"
+        "title": "Kripik Pisang",
+        "image": "/images/kripik-pisang.jpeg",
+        "content": "Kripik Pisang merupakan salah satu produk UMKM khas Desa Serubeba, Rote Timur, yang diolah dari pisang lokal pilihan menjadi camilan renyah dengan cita rasa gurih. Tersedia dalam dua varian rasa, yaitu pedas dan manis, sehingga cocok dinikmati sebagai kudapan sehari-hari maupun oleh-oleh khas dari Desa Serubeba.",
+        "cta": "Cerita selengkapnya"
       },
       {
+        "id": "kopi-sopi-rote",
         "category": "Beverages",
-        "title": "Kopi & Sopi Rote",
-        "desc": "Local coffee and traditional lontar palm wine.",
-        "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80",
-        "cta": "Taste Rote"
-      }
+        "title": "Bukit Cinta",
+        "image": "/images/bukit-cinta2.jpg",
+        "content": [
+        "Bukit Cinta merupakan salah satu potensi wisata alam yang berada di Desa Penoen, Kecamatan Rote Timur, Kabupaten Rote Ndao. Berada di kawasan perbukitan, destinasi ini menawarkan panorama alam yang memadukan hamparan perbukitan hijau dengan pemandangan laut lepas yang membentang luas. Dari puncak Bukit Cinta, pengunjung dapat menikmati suasana yang sejuk, angin yang berembus lembut, serta lanskap khas Pulau Rote yang memanjakan mata, terutama saat matahari terbit maupun menjelang matahari terbenam.",
+        "\n\nMelihat potensi tersebut, Tim KKN-PPM Universitas Gadjah Mada (UGM) Cakrawala Rote 2026 turut berkolaborasi dengan pemerintah desa dan masyarakat dalam membuka serta mengembangkan akses menuju Bukit Cinta agar lebih mudah dikunjungi. Kegiatan yang dilakukan meliputi pembersihan jalur menuju lokasi, penataan area wisata, serta pemasangan penunjuk arah sebagai langkah awal untuk meningkatkan kenyamanan dan keamanan pengunjung.",
+        "\n\nPengembangan Bukit Cinta diharapkan tidak hanya memperkenalkan keindahan alam Desa Penoen kepada masyarakat yang lebih luas, tetapi juga membuka peluang ekonomi bagi masyarakat sekitar melalui pengembangan sektor pariwisata berbasis potensi lokal. Dengan pengelolaan yang berkelanjutan dan dukungan seluruh elemen masyarakat, Bukit Cinta diharapkan dapat tumbuh menjadi salah satu destinasi wisata unggulan di Kecamatan Rote Timur sekaligus menjadi ruang bagi wisatawan untuk menikmati pesona alam Pulau Rote."
+        ],
+        "cta": "Cerita selengkapnya"
+  }
     ]
   },
   "events": {
-    "eyebrow": "Calendar",
-    "title": "Upcoming Events",
+    "eyebrow": "Kalender",
+    "title": "Agenda Mendatang",
     "featured": {
       "tag": "Featured Event",
       "title": "Festival Sasando International 2025",
@@ -283,7 +313,7 @@
     "cards": [
       {
         "tag": "Community",
-        "title": "Rote Youth Creative Network",
+        "title": "Desa Serubeba Youth Creative Network",
         "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1000&q=80"
       },
       {
@@ -298,7 +328,7 @@
       },
       {
         "tag": "Festival",
-        "title": "Rote Youth Music & Arts Festival",
+        "title": "Desa Serubeba Youth Music & Arts Festival",
         "image": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1000&q=80"
       },
       {
@@ -309,9 +339,9 @@
     ]
   },
   "weather": {
-    "eyebrow": "Plan Smart",
-    "title": "When to Visit Rote",
-    "subtitle": "Real conditions, seasonal insights, and the best windows to experience the island at its peak.",
+    "eyebrow": "Rencanakan dengan Cermat",
+    "title": "Kapan Waktu Terbaik ke Desa Serubeba",
+    "subtitle": "Kondisi nyata, insight musiman, dan waktu terbaik untuk menikmati pulau ini di puncaknya.",
     "months": [
       {
         "name": "Jan",
@@ -402,9 +432,9 @@
     ]
   },
   "map": {
-    "eyebrow": "Explore",
-    "title": "Discover Rote's Landscape",
-    "subtitle": "Navigate the island's hidden gems, beaches, and cultural landmarks.",
+    "eyebrow": "Jelajah",
+    "title": "Temukan Lanskap Desa Serubeba",
+    "subtitle": "Telusuri permata tersembunyi, pantai, dan landmark budaya pulau ini.",
     "filters": [
       {
         "key": "all",
@@ -439,7 +469,7 @@
         "lat": -10.9329,
         "lng": 122.8687,
         "desc": "World-class left-hand surf break.",
-        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=700&q=80"
+        "image": "/images/peta.jpg"
       },
       {
         "id": "nembrala",
@@ -480,19 +510,19 @@
     ]
   },
   "articles": {
-    "eyebrow": "News & Stories",
-    "title": "Latest Articles",
+    "eyebrow": "Berita & Cerita",
+    "title": "Artikel Terbaru",
     "cards": [
       {
         "id": "discovering-hidden-beaches",
-        "title": "Discovering the Hidden Beaches of Rote",
-        "title_id": "Menjelajahi Pantai Tersembunyi di Rote",
+        "title": "Warisan Gula Lontar Desa Serubeba",
+        "title_id": "Warisan Gula Lontar Desa Serubeba",
         "date": "Aug 12, 2025",
         "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80",
-        "excerpt": "A journey to the untouched coastal beauty of the island.",
-        "excerpt_id": "Sebuah perjalanan menuju keindahan pesisir pulau yang belum tersentuh.",
-        "content": "Rote Island is renowned for its surfing, but hidden along its rugged coastline are some of the most pristine and untouched beaches in Indonesia. Unlike the crowded shores of Bali, the beaches here offer a quiet escape, where the only sound is the rhythmic crashing of waves against limestone cliffs. In this article, we take you on a journey to discover Pantai Mulut Seribu, where a labyrinth of limestone islands creates hidden coves with crystal clear water. We also explore the serene stretches of sand near Bo'a, perfect for a sunset stroll. Pack your bags, rent a scooter, and get ready to find your own private slice of paradise.",
-        "content_id": "Pulau Rote terkenal dengan ombak selancarnya, namun tersembunyi di sepanjang garis pantainya yang terjal terdapat beberapa pantai paling murni dan tak tersentuh di Indonesia. Berbeda dengan pantai-pantai ramai di Bali, pantai di sini menawarkan pelarian yang tenang, di mana satu-satunya suara adalah deburan ombak yang berirama menghantam tebing kapur. Dalam artikel ini, kami mengajak Anda dalam perjalanan untuk menemukan Pantai Mulut Seribu, di mana labirin pulau-pulau kapur menciptakan teluk tersembunyi dengan air sebening kristal. Kami juga menjelajahi hamparan pasir yang tenang di dekat Bo'a, sempurna untuk berjalan-jalan saat matahari terbenam. Kemasi tas Anda, sewa skuter, dan bersiaplah untuk menemukan surga pribadi Anda."
+        "excerpt": "Usaha pembuatan gula lontar yang telah diwariskan turun-temurun sejak 1952.",
+        "excerpt_id": "Usaha pembuatan gula lontar yang telah diwariskan turun-temurun sejak 1952.",
+        "content": "Di Desa Serubeba, terdapat usaha pembuatan gula lontar yang telah dijalankan sejak tahun 1952 dan merupakan warisan turun-temurun dari orang tua. Proses pembuatan gula lontar dimulai dengan mengambil nira dari pohon lontar, kemudian menampungnya di dalam bokor sebelum dimasak di atas tungku. Nira dimasak hingga mendidih terus-menerus sampai mencapai tingkat kematangan yang tepat.\n\nSebelum dimasak, nira terlebih dahulu disaring agar kotoran dari pohon lontar tidak ikut tercampur. Setelah didinginkan, gula kemudian dimasukkan ke dalam jeriken. Dalam satu hari, hasil produksi biasanya hanya mencapai sekitar setengah jeriken sehingga diperlukan dua hari untuk menghasilkan satu jerigen penuh. Proses memasak gula membutuhkan ketelitian yang tinggi karena apabila terlambat mengangkatnya dari tungku, gula akan hangus dan berubah menjadi hitam.\n\nSelama ini pembeli datang langsung ke rumah pembuat untuk membeli gula lontar. Informasi mengenai usaha ini menyebar dari mulut ke mulut. Pembeli kemudian memasarkannya ke Kupang, bahkan ada yang membawa hingga Atambua. Namun, hingga saat ini pemasarannya belum menjangkau luar Provinsi Nusa Tenggara Timur.",
+        "content_id": "Di Desa Serubeba, terdapat usaha pembuatan gula lontar yang telah dijalankan sejak tahun 1952 dan merupakan warisan turun-temurun dari orang tua. Proses pembuatan gula lontar dimulai dengan mengambil nira dari pohon lontar, kemudian menampungnya di dalam bokor sebelum dimasak di atas tungku. Nira dimasak hingga mendidih terus-menerus sampai mencapai tingkat kematangan yang tepat.\n\nSebelum dimasak, nira terlebih dahulu disaring agar kotoran dari pohon lontar tidak ikut tercampur. Setelah didinginkan, gula kemudian dimasukkan ke dalam jeriken. Dalam satu hari, hasil produksi biasanya hanya mencapai sekitar setengah jeriken sehingga diperlukan dua hari untuk menghasilkan satu jerigen penuh. Proses memasak gula membutuhkan ketelitian yang tinggi karena apabila terlambat mengangkatnya dari tungku, gula akan hangus dan berubah menjadi hitam.\n\nSelama ini pembeli datang langsung ke rumah pembuat untuk membeli gula lontar. Informasi mengenai usaha ini menyebar dari mulut ke mulut. Pembeli kemudian memasarkannya ke Kupang, bahkan ada yang membawa hingga Atambua. Namun, hingga saat ini pemasarannya belum menjangkau luar Provinsi Nusa Tenggara Timur."
       },
       {
         "id": "art-of-sasando",
@@ -500,10 +530,10 @@
         "title_id": "Seni Sasando",
         "date": "Sep 05, 2025",
         "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80",
-        "excerpt": "Exploring the intricate craft behind Rote's iconic instrument.",
-        "excerpt_id": "Menjelajahi kerajinan rumit di balik instrumen ikonik Rote.",
-        "content": "The Sasando is more than just a musical instrument; it is the soul of Rote. Crafted from the leaves of the lontar palm and bamboo, this unique harp produces a mesmerizing, delicate sound that has echoed through the island for centuries. We sat down with local artisans who have dedicated their lives to preserving this craft. They explained the meticulous process of selecting the right palm leaves, drying them, and weaving them into the iconic semi-spherical resonator. Today, the Sasando is not only played in traditional ceremonies but has also found its way into modern music, continuing to enchant audiences worldwide.",
-        "content_id": "Sasando lebih dari sekadar alat musik; ia adalah jiwa Rote. Dibuat dari daun lontar dan bambu, harpa unik ini menghasilkan suara halus yang memesona dan telah bergema di pulau ini selama berabad-abad. Kami duduk bersama pengrajin lokal yang mendedikasikan hidup mereka untuk melestarikan kerajinan ini. Mereka menjelaskan proses teliti dalam memilih daun lontar yang tepat, mengeringkannya, dan menenunnya menjadi resonator setengah bola yang ikonik. Saat ini, Sasando tidak hanya dimainkan dalam upacara adat tetapi juga telah merambah ke musik modern, terus memikat penonton di seluruh dunia."
+        "excerpt": "Exploring the intricate craft behind Desa Serubeba's iconic instrument.",
+        "excerpt_id": "Menjelajahi kerajinan rumit di balik instrumen ikonik Desa Serubeba.",
+        "content": "The Sasando is more than just a musical instrument; it is the soul of Desa Serubeba. Crafted from the leaves of the lontar palm and bamboo, this unique harp produces a mesmerizing, delicate sound that has echoed through the village for centuries. We sat down with local artisans who have dedicated their lives to preserving this craft. They explained the meticulous process of selecting the right palm leaves, drying them, and weaving them into the iconic semi-spherical resonator. Today, the Sasando is not only played in traditional ceremonies but has also found its way into modern music, continuing to enchant audiences worldwide.",
+        "content_id": "Sasando lebih dari sekadar alat musik; ia adalah jiwa Desa Serubeba. Dibuat dari daun lontar dan bambu, harpa unik ini menghasilkan suara halus yang memesona dan telah bergema di desa ini selama berabad-abad. Kami duduk bersama pengrajin lokal yang mendedikasikan hidup mereka untuk melestarikan kerajinan ini. Mereka menjelaskan proses teliti dalam memilih daun lontar yang tepat, mengeringkannya, dan menenunnya menjadi resonator setengah bola yang ikonik. Saat ini, Sasando tidak hanya dimainkan dalam upacara adat tetapi juga telah merambah ke musik modern, terus memikat penonton di seluruh dunia."
       },
       {
         "id": "guide-to-nembrala",
@@ -513,8 +543,8 @@
         "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
         "excerpt": "Everything you need to know to catch the best waves.",
         "excerpt_id": "Segala hal yang perlu Anda ketahui untuk menangkap ombak terbaik.",
-        "content": "Nembrala is often hailed as the crown jewel of surfing in Rote, famous for its long, peeling left-hand reef break. Whether you are an experienced surfer chasing the swell or a beginner looking to ride your first wave, Nembrala has something for everyone. The best time to visit is during the dry season, from May to October, when the trade winds blow offshore and the Indian Ocean delivers consistent swells. In this guide, we break down the different peaks, the best tide conditions, and where to grab a post-surf meal. Don't forget your reef booties and plenty of sunscreen!",
-        "content_id": "Nembrala sering disebut sebagai mahkota selancar di Rote, terkenal dengan ombak karang kiri yang panjang. Baik Anda peselancar berpengalaman yang mengejar ombak besar atau pemula yang ingin menunggangi ombak pertama Anda, Nembrala memiliki sesuatu untuk semua orang. Waktu terbaik untuk berkunjung adalah selama musim kemarau, dari Mei hingga Oktober, ketika angin pasat bertiup dari darat dan Samudra Hindia memberikan ombak yang konsisten. Dalam panduan ini, kami merinci berbagai puncak ombak, kondisi pasang surut terbaik, dan tempat makan setelah berselancar. Jangan lupa sepatu karang dan tabir surya Anda!"
+        "content": "Nembrala is often hailed as the crown jewel of surfing in Desa Serubeba, famous for its long, peeling left-hand reef break. Whether you are an experienced surfer chasing the swell or a beginner looking to ride your first wave, Nembrala has something for everyone. The best time to visit is during the dry season, from May to October, when the trade winds blow offshore and the Indian Ocean delivers consistent swells. In this guide, we break down the different peaks, the best tide conditions, and where to grab a post-surf meal. Don't forget your reef booties and plenty of sunscreen!",
+        "content_id": "Nembrala sering disebut sebagai mahkota selancar di Desa Serubeba, terkenal dengan ombak karang kiri yang panjang. Baik Anda peselancar berpengalaman yang mengejar ombak besar atau pemula yang ingin menunggangi ombak pertama Anda, Nembrala memiliki sesuatu untuk semua orang. Waktu terbaik untuk berkunjung adalah selama musim kemarau, dari Mei hingga Oktober, ketika angin pasat bertiup dari darat dan Samudra Hindia memberikan ombak yang konsisten. Dalam panduan ini, kami merinci berbagai puncak ombak, kondisi pasang surut terbaik, dan tempat makan setelah berselancar. Jangan lupa sepatu karang dan tabir surya Anda!"
       },
       {
         "id": "as-big-as-what?",
@@ -530,9 +560,9 @@
     ]
   },
   "contact": {
-    "eyebrow": "Get in Touch",
-    "title": "Plan Your Rote Journey",
-    "intro": "Whether you're planning your first visit or want to connect with local communities, our team is here to guide you.",
+    "eyebrow": "Hubungi Kami",
+    "title": "Rencanakan Perjalanan Desa Serubeba Anda",
+    "intro": "Baik Anda sedang merencanakan kunjungan pertama atau ingin terhubung dengan komunitas lokal, tim kami siap membantu Anda.",
     "details": [
       {
         "label": "Location",
@@ -570,13 +600,13 @@
     ]
   },
   "footer": {
-    "brand": "ROTE NTT",
+    "brand": "ROTE TIMUR",
     "desc": "A digital gateway to the hidden paradise at the southern tip of Indonesia — where ancient culture meets breathtaking nature.",
     "columns": [
       {
         "title": "Explore",
         "links": [
-          "About Rote",
+          "About Desa Serubeba",
           "Tourism",
           "Culture",
           "Events",
@@ -605,6 +635,6 @@
         ]
       }
     ],
-    "copy": "© 2025 ROTE NTT · Kabupaten Rote Ndao, Nusa Tenggara Timur · Indonesia"
+    "copy": "© 2025 DESA SERUBEBA · Kecamatan Rote Timur, Kabupaten Rote Ndao, Nusa Tenggara Timur · Indonesia"
   }
 }
