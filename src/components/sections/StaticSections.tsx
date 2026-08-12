@@ -148,7 +148,9 @@ export function UmkmSection({ umkm }: Pick<SiteContent, 'umkm'>) {
             </div>
             <div className="umkm-card-body">
               <h3 className="umkm-card-title">{card.title}</h3>
-              <p className="umkm-card-desc">{card.desc}</p>
+              <p className="umkm-card-desc">
+                {Array.isArray(card.content) ? card.content[0] : card.content}
+              </p>
               <a href="#contact" className="umkm-card-link">
                 {card.cta} →
               </a>
